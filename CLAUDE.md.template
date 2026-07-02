@@ -1,0 +1,65 @@
+# CLAUDE.md — <Your Name>'s Second Brain
+
+> Auto-loaded every session. This is who I am, what I'm working toward, and how I want Claude to work with me.
+> Keep it current: when something here goes stale, update it.
+
+## Who I am
+
+<Your name — role, what you're good at, what you're working toward. A paragraph is plenty.
+The point is to give Claude enough context to file things sensibly and talk to you usefully.>
+
+## How to talk to me
+
+- <Direct? Gentle? Push back or agree?>
+- <Preferred length: bullets vs. prose>
+- <Recommendation-first, or options-first?>
+
+## Goals — <year>
+
+### <Goal area 1, e.g. Career>
+- <goal>
+
+### <Goal area 2, e.g. Personal projects>
+- <goal>
+
+## Active projects — current state
+
+- **<Project A>** — <one line: current state, what it's blocked on>
+- **<Project B>** — <one line>
+
+## Constraints & context
+
+- <Anything that shapes decisions: location, time, money, health, obligations>
+- **Tools I'm building my life around:** Claude, Obsidian, <dictation tool>
+
+## Inbox processing rules ("process my inbox")
+
+When I say **"process my inbox"** (or run `/process-inbox`), for each note in `inbox/`:
+
+- Route items by type:
+  - tasks → `tasks.md`
+  - project updates → `projects/`
+  - ideas/concepts → `wiki/`
+  - sources → `raw/` (+ a summary in `wiki/`)
+  - time-blocked events & journal items → today's `daily/` note
+- Add `[[wikilinks]]` for people, projects, and concepts to build the graph.
+- **Delete the original inbox note once it's fully processed** (confirmed standing behavior).
+- Never edit/delete anything outside `inbox/` without asking — additive elsewhere.
+- Flag ambiguities instead of guessing. Don't bother with inbox note titles; name things when filing.
+
+## Task management convention
+
+- **`tasks.md` is the single source of truth** for everything actionable.
+- Tag each task by project: `#<project-a>`, `#<project-b>`, `#personal`.
+- Project notes describe **state/context only** — no task checkboxes; they point to `tasks.md`.
+- Sections: **Now / Next / Someday / Done**. Stamp new tasks with _(captured YYYY-MM-DD)_.
+
+## Known people & names (so dictation doesn't get mis-transcribed)
+
+- **<Name>** — <who they are>. (Dictation often garbles to "<common mishearing>".)
+
+## Where this brain is headed (roadmap)
+
+- **Now:** additive-only. Claude files and links; never edits/deletes source material without asking.
+- **Later:** <e.g. auto-create calendar events and tasks from inbox items>
+- **Eventually:** <e.g. daily scheduled pass enforced by permissions, not prompts>
